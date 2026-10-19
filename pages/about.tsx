@@ -41,7 +41,7 @@ export default function About() {
                 <div className="mt-4 border-t border-[#E0E0E0]"></div>
                 <span className="mt-2 text-[11px] leading-[14px] text-[#999999] font-[350]">Get in touch</span>
                 <nav className="mt-1 flex flex-col items-start text-[14px] leading-[18px] font-[350]">
-                    <a href="mailto:alexluowan@gmail.com" className="w-fit text-[#575757] py-[1px] hover:text-[#F25410] transition-colors duration-200 ease-in-out hover-target-small">Email</a>
+                    <a href="mailto:aaluowan@gmail.com" className="w-fit text-[#575757] py-[1px] hover:text-[#F25410] transition-colors duration-200 ease-in-out hover-target-small">Email</a>
                     <a href="https://www.linkedin.com/in/alexluowan" target="_blank" rel="noreferrer" className="w-fit text-[#575757] py-[1px] hover:text-[#F25410] transition-colors duration-200 ease-in-out hover-target-small">LinkedIn</a>
                 </nav>
             </aside>
