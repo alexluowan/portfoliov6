@@ -15,9 +15,7 @@ import WorksNav, {Section} from "@/components/home/WorksNav"
 import AnimatedSection from "@/components/AnimatedSection"
 import { heroAnimation, fadeInUp, fadeInUpStagger } from "@/animations/animationVariants"
 import Link from "next/link"
-import Head from "next/head"
-
-const SHARE_IMAGE = "https://www.alexluowan.ca/work/88rising/88risingsharelinkimg.jpg"
+import ShareMeta from "@/components/projects/ShareMeta"
 
 export default function Rising88() {
     const mainRef = useRef<HTMLDivElement>(null)
@@ -96,31 +94,16 @@ export default function Rising88() {
 
     return (
         <div className="flex flex-col gap-x-4 px-4 md:flex-row md:h-screen md:overflow-hidden max-w-[1800px] mx-auto">
-            <Head>
-                <title>88rising Website Redesign — Alex Luowan</title>
-                <meta
-                    name="description"
-                    content="Turning 88rising's website into a discovery engine for fans across Asia."
-                />
-                <meta property="og:title" content="88rising Website Redesign" />
-                <meta
-                    property="og:description"
-                    content="A platform for fans to discover and support 88rising's artist roster."
-                />
-                <meta property="og:type" content="article" />
-                <meta property="og:url" content="https://www.alexluowan.ca/88rising" />
-                <meta property="og:image" content={SHARE_IMAGE} />
-                <meta property="og:image:width" content="1920" />
-                <meta property="og:image:height" content="1080" />
-                <meta property="og:image:alt" content="88rising homepage with the language mosaic and 88 logo" />
-                <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="88rising Website Redesign" />
-                <meta
-                    name="twitter:description"
-                    content="A platform for fans to discover and support 88rising's artist roster."
-                />
-                <meta name="twitter:image" content={SHARE_IMAGE} />
-            </Head>
+            <ShareMeta
+                title="88rising Website Redesign"
+                description="Turning 88rising's website into a discovery engine for fans across Asia."
+                summary="A platform for fans to discover and support 88rising's artist roster."
+                path="/88rising"
+                image="/work/88rising/88risingsharelinkimg.jpg"
+                imageAlt="88rising homepage with the language mosaic and 88 logo"
+                width={1920}
+                height={1080}
+            />
             <aside
                 className="hidden md:flex w-full shrink-0 pt-4 md:sticky md:top-0 md:h-svh md:w-[320px] md:py-4 flex-col transition-opacity duration-200 ease-out"
                 style={{opacity: sidebarOpacity}}

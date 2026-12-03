@@ -9,6 +9,7 @@ import CaseStudyContent from '@/components/projects/CaseStudyContent'
 import AnimatedSection from '@/components/AnimatedSection'
 import {heroAnimation, fadeInUp, fadeInUpStagger} from '@/animations/animationVariants'
 import Link from 'next/link'
+import ShareMeta from '@/components/projects/ShareMeta'
 import Image from 'next/image'
 import {refreshCursor} from '@/cursor/useCursor'
 
@@ -226,6 +227,15 @@ export default function AthenaHQ() {
 
     return (
         <div className="flex flex-col gap-x-4 px-4 md:flex-row md:h-screen md:overflow-hidden max-w-[1800px] mx-auto">
+            <ShareMeta
+                title="Modular Dashboards"
+                description="Redesigning the command centre for AI search visibility."
+                path="/athena"
+                image="/project-covers/athena-olympus-thumbnail.png"
+                imageAlt="AthenaHQ Olympus dashboard"
+                width={3076}
+                height={3076}
+            />
             <aside
                 className="hidden md:flex w-full shrink-0 pt-4 md:sticky md:top-0 md:h-svh md:w-[320px] md:py-4 flex-col transition-opacity duration-200 ease-out"
                 style={{opacity: sidebarOpacity}}
