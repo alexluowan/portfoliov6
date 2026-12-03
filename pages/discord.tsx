@@ -10,6 +10,7 @@ import CaseStudyContent from '@/components/projects/CaseStudyContent'
 import AnimatedSection from '@/components/AnimatedSection'
 import {heroAnimation, fadeInUp} from '@/animations/animationVariants'
 import Link from 'next/link'
+import ShareMeta from '@/components/projects/ShareMeta'
 import Image from 'next/image'
 
 const DotLottieReact = dynamic(
@@ -84,6 +85,15 @@ export default function DiscordCatchup() {
 
     return (
         <div className="flex min-h-0 flex-col gap-x-4 px-4 md:h-screen md:flex-row md:overflow-hidden max-w-[1800px] mx-auto">
+            <ShareMeta
+                title="Discord Highlights"
+                description="Surfacing what matters when you've been away from Discord."
+                path="/discord"
+                image="/work/discord/discordsharelinkimg.jpg"
+                imageAlt="Discord Highlights card on a phone"
+                width={1280}
+                height={1660}
+            />
             <aside
                 className="hidden md:flex w-full shrink-0 pt-4 md:sticky md:top-0 md:h-svh md:w-[320px] md:py-4 flex-col transition-opacity duration-200 ease-out"
                 style={{opacity: sidebarOpacity}}

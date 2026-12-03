@@ -8,6 +8,7 @@ import WorksNav, {Section} from '@/components/home/WorksNav'
 import AnimatedSection from '@/components/AnimatedSection'
 import {heroAnimation, fadeInUp, fadeInUpStagger} from '@/animations/animationVariants'
 import Link from 'next/link'
+import ShareMeta from '@/components/projects/ShareMeta'
 import Image from 'next/image'
 
 export default function BlueberrySocial() {
@@ -83,6 +84,15 @@ export default function BlueberrySocial() {
 
     return (
         <div className="flex flex-col gap-x-4 px-4 md:flex-row md:h-screen md:overflow-hidden max-w-[1800px] mx-auto">
+            <ShareMeta
+                title="Automating personal social engagement"
+                description="AI-powered marketing for every customer interaction."
+                path="/blueberry"
+                image="/project-covers/blueberrythumbnail.png"
+                imageAlt="Blueberry comment inbox on a desktop display"
+                width={1165}
+                height={720}
+            />
             <aside
                 className="hidden md:flex w-full shrink-0 pt-4 md:sticky md:top-0 md:h-svh md:w-[320px] md:py-4 flex-col transition-opacity duration-200 ease-out"
                 style={{opacity: sidebarOpacity}}

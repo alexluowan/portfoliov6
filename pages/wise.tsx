@@ -10,6 +10,7 @@ import CaseStudyContent from '@/components/projects/CaseStudyContent'
 import AnimatedSection from '@/components/AnimatedSection'
 import {heroAnimation, fadeInUp} from '@/animations/animationVariants'
 import Link from 'next/link'
+import ShareMeta from '@/components/projects/ShareMeta'
 
 export default function WiseCaseStudy() {
     const mainRef = useRef<HTMLDivElement>(null)
@@ -103,6 +104,15 @@ export default function WiseCaseStudy() {
 
     return (
         <div className="flex flex-col gap-x-4 px-4 md:flex-row md:h-screen md:overflow-hidden max-w-[1800px] mx-auto">
+            <ShareMeta
+                title="Wise"
+                description="Splitting group expenses across different countries and currencies."
+                path="/wise"
+                image="/project-covers/wisethumbnail.png"
+                imageAlt="Wise split payment on two phones"
+                width={1920}
+                height={1080}
+            />
             <aside
                 className="hidden md:flex w-full shrink-0 pt-4 md:sticky md:top-0 md:h-svh md:w-[320px] md:py-4 flex-col transition-opacity duration-200 ease-out"
                 style={{opacity: sidebarOpacity}}
