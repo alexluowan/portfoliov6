@@ -184,10 +184,10 @@ export default function Home() {
                             <FeedCard
                                 mediaSrc="/project-covers/phlurthumbnail.png"
                                 mediaType="image"
-                                aspectClass="aspect-[2/1]"
+                                aspectClass="aspect-video"
                                 meta="Phlur — 2025"
-                                title="Membership Upsell & Brand Modules"
-                                subtitle="A slim, one-click membership upsell that lifted attachments 12%."
+                                title="Membership Module"
+                                subtitle="A slim, one-click membership add-on that lifted attachments 12%."
                                 justSeen={lastVisited === 'phlur'}
                             />
                         </Link>

@@ -19,9 +19,12 @@ export default function PhlurCaseStudy() {
 
     const sections: Section[] = [
         {label: 'Intro', sectionId: 'hero'},
-        {label: 'Art Direction', sectionId: 'art-direction'},
-        {label: 'Membership', sectionId: 'membership'},
-        {label: 'Collection & Sign-up', sectionId: 'collection'},
+        {label: 'Problem', sectionId: 'problem'},
+        {label: 'Idea', sectionId: 'idea'},
+        {label: 'Final Design', sectionId: 'final-design'},
+        {label: 'Component', sectionId: 'component'},
+        {label: 'Result', sectionId: 'result'},
+        {label: 'Also at Phlur', sectionId: 'also-at-phlur'},
     ]
 
     useEffect(() => {
@@ -111,13 +114,13 @@ export default function PhlurCaseStudy() {
     return (
         <div className="flex flex-col gap-x-4 px-4 md:flex-row md:h-screen md:overflow-hidden max-w-[1800px] mx-auto">
             <ShareMeta
-                title="Phlur"
-                description="A slim, one-click membership upsell and brand modules for Phlur, a fragrance DTC brand."
+                title="Phlur Membership Module"
+                description="A slim, one-click membership add-on for Phlur's product pages and cart that drove a 12% lift in membership attachments."
                 path="/phlur"
                 image="/project-covers/phlurthumbnail.png"
-                imageAlt="Phlur Amazon brand store module"
-                width={2000}
-                height={1000}
+                imageAlt="Phlur cart panel with a slim membership module"
+                width={1600}
+                height={900}
             />
             <aside
                 className="hidden md:flex w-full shrink-0 pt-4 md:sticky md:top-0 md:h-svh md:w-[320px] md:py-4 flex-col transition-opacity duration-200 ease-out"
@@ -129,7 +132,7 @@ export default function PhlurCaseStudy() {
                     ← Back
                 </Link>
                 <div className="flex flex-col gap-y-4 pt-6">
-                    <h1>Phlur</h1>
+                    <h1>Phlur Membership Module</h1>
                     <p className="caption text-[#5e5e5d]">{metaLabel}</p>
                 </div>
                 <div className="mt-8">
@@ -150,7 +153,7 @@ export default function PhlurCaseStudy() {
                     <Link href="/" className="w-fit text-[14px] leading-[18px] text-[#575757] font-[350] hover:text-[#F25410] transition-colors duration-200 ease-in-out hover-target-small">
                         ← Back
                     </Link>
-                    <h1 className="mt-4">Phlur</h1>
+                    <h1 className="mt-4">Phlur Membership Module</h1>
                     <p className="caption text-[#5e5e5d] mt-2">{metaLabel}</p>
                 </div>
 
@@ -163,21 +166,21 @@ export default function PhlurCaseStudy() {
                     >
                         <div className="w-full max-w-[768px] mx-auto">
                             <Image
-                                src="/work/phlur/amazon-module-hero.png"
-                                alt="Phlur Amazon brand store module with the headline Phlur creates scents for the present tense"
-                                width={2000}
-                                height={1000}
+                                src="/work/phlur/membership-cart-panel-desktop.png"
+                                alt="Phlur cart panel with a slim membership module: Membership, $50/yr, Add"
+                                width={1600}
+                                height={900}
                                 priority
                                 sizes="(max-width: 768px) calc(100vw - 2rem), 768px"
-                                className="w-full object-cover"
+                                className="w-full h-auto"
                             />
                             <h2 className="mt-[2rem] text-black">
-                                A slim, one-click membership upsell and brand modules for a fragrance DTC brand.
+                                I conceived and designed a slim, one-click membership add-on for the PDP and cart. It drove a 12% lift in membership attachments.
                             </h2>
                             <div className="flex flex-wrap gap-y-4 mt-4">
                                 <div className="w-1/2 md:w-1/4 pr-4 flex flex-col gap-y-2">
                                     <p className="caption text-[#5e5e5d]">Project</p>
-                                    <p className="text-[#5e5e5d]">Phlur</p>
+                                    <p className="text-[#5e5e5d]">Phlur Membership Module</p>
                                 </div>
                                 <div className="w-1/2 md:w-1/4 pr-4 flex flex-col gap-y-2">
                                     <p className="caption text-[#5e5e5d]">Role</p>
@@ -192,63 +195,63 @@ export default function PhlurCaseStudy() {
                                     <p className="text-[#5e5e5d]">12% lift in membership attachments</p>
                                 </div>
                             </div>
-                            <p className="caption text-[#5e5e5d] mt-6">
-                                Layout and typography by me. Photography is a Phlur brand asset.
-                            </p>
                         </div>
                     </motion.div>
 
                     <div className="flex flex-col gap-y-[8rem]">
                         <AnimatedSection
-                            data-section="art-direction"
+                            data-section="problem"
                             variants={fadeInUp}
-                            className="flex flex-col gap-y-[2.5rem]"
                         >
                             <CaseStudyContent
-                                subtitle="art direction"
-                                title="Amazon brand store modules"
-                                description="Layouts and type for Phlur's Amazon brand store, across full-width, split 50/50 and grid-slice modules."
-                                imageSrc="/work/phlur/amazon-module-variant-1.png"
-                                imageWidth={2000}
-                                imageHeight={1000}
-                                mediaAlt="Phlur Amazon brand store module, variant one"
-                            />
-                            <Figure
-                                src="/work/phlur/amazon-module-variant-2.png"
-                                alt="Phlur Amazon brand store module, variant two"
-                                width={2000}
-                                height={1000}
-                            />
-                            <Figure
-                                src="/work/phlur/deodorant-benefits-desktop.png"
-                                alt="Phlur deodorant product page benefits section: No aluminum. No baking soda. No irritation."
-                                width={1600}
-                                height={620}
-                                caption="The same layout and type approach on the product page, in the deodorant benefits section."
+                                subtitle="problem"
+                                title="Membership was easy to miss"
+                                description="Phlur needed a way to offer membership in the shopping flow without cluttering clean, photo-led product pages."
                             />
                         </AnimatedSection>
 
                         <AnimatedSection
-                            data-section="membership"
+                            data-section="idea"
                             variants={fadeInUp}
                             className="flex flex-col gap-y-[2.5rem]"
                         >
                             <CaseStudyContent
-                                subtitle="membership"
-                                title="A one-click membership upsell"
-                                description="Shipped Phlur's Q2 membership upsell and a Build a Set module: slim, sticky panels on the PDP and cart that let shoppers bundle scents or add a membership in one click, on desktop and mobile."
+                                subtitle="idea"
+                                title="Starting loud, then going quiet"
+                                description="The concept was mine. I explored louder patterns first: a refined toggle, radio selector, join button, dropdown, promo photo card and a light/dark membership banner. Then I chose a slim, one-click module. Member pricing shows a strikethrough price and highlighted savings."
                             />
+                            <Figure
+                                src="/work/phlur/membership-exploration-toggle.png"
+                                alt="Early exploration: a refined membership toggle on the product page with a strikethrough price and highlighted savings"
+                                width={1600}
+                                height={1100}
+                                caption="Early exploration: a refined toggle with a strikethrough price and highlighted savings."
+                            />
+                            <Figure
+                                src="/work/phlur/membership-exploration-banner.png"
+                                alt="Early exploration: a light membership banner below the add to cart button"
+                                width={1600}
+                                height={1100}
+                                caption="Early exploration: a light membership banner below add to cart."
+                            />
+                        </AnimatedSection>
+
+                        <AnimatedSection
+                            data-section="final-design"
+                            variants={fadeInUp}
+                            className="flex flex-col gap-y-[2.5rem]"
+                        >
                             <CaseStudyContent
-                                subtitle="explorations"
-                                title="From loud to quiet"
-                                description="Early directions were louder: a refined toggle, radio selector, join button, dropdown, promo photo card and a light/dark membership banner. The final module is subtle and slim, and sits inside the existing PDP and cart without competing with the product photography. Member pricing shows a strikethrough original price with highlighted savings."
+                                subtitle="final design"
+                                title="One slim, one-click module"
+                                description="The final module sits inside the existing PDP and cart without competing with the product photography."
                             />
                             <Figure
                                 src="/work/phlur/membership-pdp-callout-desktop.png"
                                 alt="Phlur Rose Whip product page with the membership callout under the add to cart button"
                                 width={1600}
                                 height={900}
-                                caption="The final PDP callout: one line, one link, no fight with the product shot."
+                                caption="On the PDP: a single line and a link."
                             />
                             <div className="w-full max-w-[768px] mx-auto">
                                 <div className="flex flex-row gap-x-4 items-end">
@@ -270,9 +273,37 @@ export default function PhlurCaseStudy() {
                                     />
                                 </div>
                                 <p className="text-[#5e5e5d] mt-[1rem]">
-                                    The same one-click add in the cart panel, on desktop and mobile.
+                                    In the cart: one click to add, on desktop and mobile.
                                 </p>
                             </div>
+                        </AnimatedSection>
+
+                        <AnimatedSection
+                            data-section="component"
+                            variants={fadeInUp}
+                            className="flex flex-col gap-y-[2.5rem]"
+                        >
+                            <CaseStudyContent
+                                subtitle="component"
+                                title="Built to be reused"
+                                description="The module is a reusable component with large and small variants."
+                            />
+                            <div className="w-full max-w-[768px] mx-auto">
+                                <Image
+                                    src="/work/phlur/membership-cart-module-component.png"
+                                    alt="The Membership Cart Module component in large and small variants"
+                                    width={667}
+                                    height={460}
+                                    sizes="(max-width: 768px) calc(100vw - 2rem), 480px"
+                                    className="w-full max-w-[480px] h-auto"
+                                />
+                            </div>
+                        </AnimatedSection>
+
+                        <AnimatedSection
+                            data-section="result"
+                            variants={fadeInUp}
+                        >
                             <div className="w-full max-w-[768px] mx-auto">
                                 <p className="caption text-[#5e5e5d]">result</p>
                                 <h2 className="text-black mt-[0.5rem]">12% lift in membership attachments</h2>
@@ -280,26 +311,41 @@ export default function PhlurCaseStudy() {
                         </AnimatedSection>
 
                         <AnimatedSection
-                            data-section="collection"
+                            data-section="also-at-phlur"
                             variants={fadeInUp}
-                            className="flex flex-col gap-y-[2.5rem]"
                         >
-                            <CaseStudyContent
-                                subtitle="collection"
-                                title="Collection grid with a sticky CTA"
-                                description="A sticky add-to-cart bar rides over the editorial image as shoppers scroll the collection."
-                                imageSrc="/work/phlur/collection-grid-sticky-cta-desktop.png"
-                                imageWidth={1600}
-                                imageHeight={1035}
-                                mediaAlt="Phlur collection page with a sticky add to cart bar over an editorial image"
-                            />
-                            <Figure
-                                src="/work/phlur/signup-modal-desktop.png"
-                                alt="Phlur editorial sign-up modal over the home page hero"
-                                width={1600}
-                                height={900}
-                                caption="An editorial sign-up modal that invites shoppers to become a member."
-                            />
+                            <div className="w-full max-w-[768px] mx-auto border-t border-[#e5e5e5] pt-[2rem]">
+                                <p className="caption text-[#5e5e5d]">also at phlur</p>
+                                <div className="grid grid-cols-2 gap-4 mt-[1.5rem]">
+                                    <Image
+                                        src="/work/phlur/amazon-module-hero.png"
+                                        alt="Phlur Amazon brand store module"
+                                        width={2000}
+                                        height={1000}
+                                        sizes="(max-width: 768px) 50vw, 376px"
+                                        className="w-full h-auto"
+                                    />
+                                    <Image
+                                        src="/work/phlur/amazon-module-variant-1.png"
+                                        alt="Phlur Amazon brand store module, second layout"
+                                        width={2000}
+                                        height={1000}
+                                        sizes="(max-width: 768px) 50vw, 376px"
+                                        className="w-full h-auto"
+                                    />
+                                </div>
+                                <Image
+                                    src="/work/phlur/deodorant-benefits-desktop.png"
+                                    alt="Phlur deodorant product page benefits section: No aluminum. No baking soda. No irritation."
+                                    width={1600}
+                                    height={620}
+                                    sizes="(max-width: 768px) calc(100vw - 2rem), 768px"
+                                    className="w-full h-auto mt-4"
+                                />
+                                <p className="text-[#5e5e5d] mt-[1rem]">
+                                    Amazon brand store modules and a deodorant PDP section. Layout and typography by me, photography by Phlur.
+                                </p>
+                            </div>
                         </AnimatedSection>
                     </div>
                 </div>
