@@ -180,6 +180,17 @@ export default function Home() {
                                 justSeen={lastVisited === 'blueberry'}
                             />
                         </Link>
+                        <Link href="/phlur" className="feed-card hover-target-big transition-opacity duration-200">
+                            <FeedCard
+                                mediaSrc="/project-covers/phlurthumbnail.png"
+                                mediaType="image"
+                                aspectClass="aspect-[2/1]"
+                                meta="Phlur — 2025"
+                                title="Membership Upsell & Brand Modules"
+                                subtitle="A slim, one-click membership upsell that lifted attachments 12%."
+                                justSeen={lastVisited === 'phlur'}
+                            />
+                        </Link>
                     </div>
                 </div>
             </main>
